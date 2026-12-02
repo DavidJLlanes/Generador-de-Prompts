@@ -125,7 +125,8 @@ test('sdSize devuelve múltiplos de 64 y respeta la proporción', () => {
 });
 
 test('aspectNote da nota para proporciones conocidas y nada para «sin definir»', () => {
-  assert.match(aspectNote('9:19.5'), /phone-screen/);
+  assert.match(aspectNote('9:19.5'), /full-frame vertical/);
+  assert.doesNotMatch(aspectNote('9:19.5') + aspectNote('16:9'), /phone|screen|widget|dock|clock|icon|wallpaper/i, 'sin palabras de interfaz: hacen que el modelo dibuje un móvil');
   assert.match(aspectNote('21:9'), /Ultra-wide/);
   assert.equal(aspectNote(''), '');
 });

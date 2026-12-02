@@ -7,9 +7,9 @@
 export const ASPECT_NOTES = {
   square: 'Square format: balanced composition with the subject centered or on a third and even margins on all sides.',
   tall: 'Vertical format: composition built in height with the subject in the central third, breathing room above and below, and elements that guide the eye vertically.',
-  phone: 'Vertical phone-screen format: main subject in the lower-middle third, with the upper third kept calmer and softly textured so the clock and widgets do not cover the subject, and the bottom strip free of critical detail because of the dock; the scene develops in height with layered depth.',
+  phone: 'Tall full-frame vertical composition: main subject in the lower-middle third, the upper third kept calm with open sky or soft negative space, and the bottom strip free of critical detail; the scene develops in height with layered depth. Pure artwork that fills the entire frame edge to edge as a full-bleed image.',
   landscape: 'Horizontal format: balanced landscape composition with the subject on a third and the horizon on the upper or lower third.',
-  wide: 'Horizontal desktop format: panoramic composition with the main subject on a third (rule of thirds) and the opposite side calmer for desktop icons; horizon on the lower or upper third as the scene requires.',
+  wide: 'Horizontal panoramic composition with the main subject on a third (rule of thirds) and the opposite side calmer with open negative space; horizon on the lower or upper third as the scene requires. Pure artwork that fills the entire frame edge to edge.',
   ultra: 'Ultra-wide format: panoramic composition that extends horizontally, with the subject in the center or on a third and secondary elements and atmosphere filling the edges; nothing essential near the borders, which must not be cropped.',
 };
 
